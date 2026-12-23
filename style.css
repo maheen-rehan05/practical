@@ -1,0 +1,40 @@
+body{
+    background-color: black;
+    font-family: arial;
+    color: white;
+}
+p{
+    text-align: center;
+    color: white;
+}
+li{
+    color: white;
+    text-align: center;
+}
+h1{
+    color: black;
+    text-align: center;
+    color: white;
+}
+form{
+    margin-left: 40%;
+    width: 350px;
+    padding: 20px;
+   background-color: white;
+   color: black;
+   border-radius: 50px;
+}
+input{
+    width: 100%;
+    margin-bottom:10px;
+    border-radius: 5px;
+}
+button{
+    border-radius: 10px;
+    background-color: red;
+    color: white;
+}
+button:hover{
+    background-color: black;
+    transition-duration: 2s;
+}
